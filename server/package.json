@@ -1,0 +1,11 @@
+{
+  "name": "fc-qwen-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "断点·数学学习诊断智能体的千问代理（阿里云函数计算 FC + 百炼 DashScope）",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
