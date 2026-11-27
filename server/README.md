@@ -1,5 +1,7 @@
 # fc-qwen-proxy —— 断点 · 千问代理（阿里云 FC + 百炼）
 
+> 通用版已独立开源：https://github.com/uy07/fc-qwen-proxy
+
 一个**零依赖**的 Node.js 函数：把 App 的请求转发给百炼（DashScope）的千问，
 用环境变量保存 API Key，并在响应里加 `Access-Control-Allow-Origin: *`。
 一次同时解决 **Key 泄露** 和 **浏览器 CORS** 两个问题。
